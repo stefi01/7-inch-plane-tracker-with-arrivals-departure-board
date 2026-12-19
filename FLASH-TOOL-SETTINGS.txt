@@ -1,0 +1,19 @@
+Airport Board — 7 inch Waveshare — Flash Download Tool (Espressif)
+
+Use the four files in bins/ with the addresses in bins/flash addresses.txt.
+
+SPI SPEED: 80MHz
+SPI MODE: DIO
+DoNotChgBin: ticked
+Do not press ERASE unless you mean to wipe the whole chip.
+
+Addresses:
+0x0      airport_7.ino.bootloader.bin
+0x8000   airport_7.ino.partitions.bin
+0xe000   boot_app0.bin
+0x10000  airport_7.ino.esp32s3.bin
+
+COM port: UART1 socket on the Waveshare board.
+Chip: ESP32-S3, 8MB flash.
+
+Wi-Fi OTA (CHECK / INSTALL on the screen) uses ota/ws7.bin instead. Buyers on Wi-Fi do not need this tool.

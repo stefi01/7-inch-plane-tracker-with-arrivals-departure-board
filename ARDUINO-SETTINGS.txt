@@ -1,0 +1,26 @@
+Airport Board — 7 inch Waveshare — Arduino IDE settings
+
+Sketch folder: airport_7 (open that folder, not a parent folder with two .ino files)
+
+Board: ESP32S3 Dev Module
+PSRAM: OPI PSRAM
+Flash Size: 8MB (64Mb)
+Partition Scheme: 8M with spiffs (3MB APP/1.5MB SPIFFS)
+Flash Mode: QIO 80MHz
+Upload Speed: 921600
+Erase All Flash Before Sketch Upload: Disabled
+
+Waveshare: switch on UART1, cable in the UART socket, leave BOOT alone, press RESET once after upload.
+
+Libraries (Library Manager or copy from libraries/ in this repo into Documents\Arduino\libraries):
+- GFX Library for Arduino
+- ArduinoJson
+- TJpg_Decoder
+
+Touch is GT911 on this board. There is no XPT2046 file in this sketch folder.
+
+Panel clock in the sketch stays 12500000. Bounce stays 800 * 10. Leave both.
+Prefs name: board
+
+This is the Airport Board 7 inch product (map + BOARD arrivals/departures). It is not the plain plane tracker sketch and not the 4.3 inch Freenove board.
+Do not put clock 9000000 or bounce 272 * 20 on this file.

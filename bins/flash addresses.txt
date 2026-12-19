@@ -1,0 +1,11 @@
+Airport Board 7 inch (Waveshare ESP32-S3-Touch-LCD-7). Firmware 3.70.
+Board ESP32-S3. Flash download tool: SPI SPEED 80MHz, SPI MODE DIO, DoNotChgBin ticked, do not press ERASE.
+Arduino Tools for this export: ESP32S3 Dev Module, Flash Size 8MB (64Mb), Partition Scheme 8M with spiffs (3MB APP/1.5MB SPIFFS), PSRAM OPI, Flash Mode QIO, Upload Speed 921600.
+
+0x0      airport_7.ino.bootloader.bin
+0x8000   airport_7.ino.partitions.bin
+0xe000   boot_app0.bin
+0x10000  airport_7.ino.esp32s3.bin
+
+All four files. The app bin goes at 0x10000. airport_7.ino.bin is the same app image as airport_7.ino.esp32s3.bin.
+This 8MB build has two app slots of 0x330000 bytes. The app bin is 1321104 bytes and fits the spare slot.
